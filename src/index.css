@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-biology-dark text-gray-200 antialiased selection:bg-biology-magenta selection:text-white;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+.glass-panel {
+  @apply bg-biology-card/60 backdrop-blur-md border border-gray-800/50 rounded-2xl shadow-xl;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+#root {
+  width: 100%;
+}
